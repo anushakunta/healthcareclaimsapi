@@ -1,0 +1,34 @@
+{
+  "name": "Healthcare Claims API (Rails 6)",
+  "description": "Rails 6 API with JWT (access+refresh), Redis cache, Sidekiq, PostgreSQL, Swagger, and Heroku one-click deploy.",
+  "env": {
+    "JWT_SECRET": {
+      "description": "JWT signing secret",
+      "generator": "secret"
+    },
+    "REFRESH_SECRET": {
+      "description": "Refresh token signing secret",
+      "generator": "secret"
+    },
+    "RAILS_ENV": {
+      "value": "production"
+    }
+  },
+  "addons": [
+    "heroku-postgresql",
+    "heroku-redis"
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/ruby"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1
+    },
+    "worker": {
+      "quantity": 1
+    }
+  }
+}

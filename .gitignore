@@ -1,0 +1,8 @@
+/.bundle
+/log/*
+/tmp/*
+/vendor/bundle
+/.env
+/node_modules
+.byebug_history
+coverage
